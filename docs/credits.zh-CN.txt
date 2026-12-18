@@ -1,0 +1,53 @@
+﻿太阳系漫游  ·  资料与授权
+
+作品说明
+
+全景按观赏需要压缩轨道半径、调整视觉尺寸与运动速度。轨道是倾斜投影的简化圆轨道，初始角度由画面构图决定。默认会加快外行星相对公转。「公转按真实周期比」采用各天体的恒星公转周期比，1× 下地球约 183 秒绕日一周。自转、天气和解说动画仍使用便于观看的速度。日期与位置不可用于实际观测或导航。
+
+“大小对比”以等体积球的平均直径为基准，两颗球体使用相同的像素比例。光环不计入直径，间隔仅用于排版。概览中的赤道直径与平均直径可能不同。按照 NASA Planetary Fact Sheet 中 Volumetric mean radius 一栏，采用下列近似平均半径，单位为千米。
+
+太阳 695700     水星 2439.7    金星 6051.8    地球 6371.0    火星 3389.5
+木星 69911      土星 58232     天王星 25362    海王星 24622   月球 1737.4
+
+地球夜间灯光取自合成贴图。太阳日珥、天气变化、星环、日食、剖面和月相是示意动画。剖面层厚和配色为便于识别做了调整，部分天体的深部结构仍在研究中。日全食按假想中心食演示，时间变化经过压缩和局部放慢。请勿依据画面预测日食，也不要在现实中无防护地直视太阳。
+
+天文资料
+
+NASA Science  ·  Solar System Exploration
+https://science.nasa.gov/solar-system/facts/
+https://science.nasa.gov/sun/facts/
+https://science.nasa.gov/mercury/facts/
+https://science.nasa.gov/venus/facts/
+https://science.nasa.gov/earth/facts/
+https://science.nasa.gov/moon/facts/
+https://science.nasa.gov/mars/facts/
+https://science.nasa.gov/jupiter/facts/
+https://science.nasa.gov/saturn/facts/
+https://science.nasa.gov/uranus/facts/
+https://science.nasa.gov/neptune/facts/
+
+NASA  ·  Planetary Fact Sheet
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html
+
+图像素材
+
+Solar System Scope — Solar System Textures
+https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+使用范围包括太阳、八大行星、月球、地球昼夜与云层、金星表面与大气、土星光环和银河贴图。制作时做了缩放、裁切、调色、锐化、投影、动态光照、程序化纹理叠加和格式转换。界面图标、启动图标、演示视频与预览图也使用了这些素材的渲染结果。再分发相关素材或渲染作品时，请保留相应的来源和授权信息。资料与素材的原作者未为本作品提供背书。
+
+Windows 组件
+
+Microsoft Edge WebView2 SDK 1.0.3537.50
+随附 WebView2Loader.dll、Microsoft.Web.WebView2.Core.dll 和 Microsoft.Web.WebView2.WinForms.dll。相关许可与第三方声明位于「组件」中的 LICENSE.txt 与 NOTICE.txt。WebView2 运行时由系统提供。

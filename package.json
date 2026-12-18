@@ -1,0 +1,13 @@
+{
+  "name": "solar-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "太阳系漫游 · 可离线运行的 WebGL 2 太阳系互动桌面壁纸",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "build:site": "node scripts/build.cjs --site",
+    "test": "npm run build && node tests/interactions.cjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright-core": "1.66.0" }
+}
